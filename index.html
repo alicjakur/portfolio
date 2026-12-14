@@ -1,277 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Alicja Kur - Portfolio</title>
-    <link rel="website icon" type="png" href="./img/logo.svg" width="16" height="16">
-    <link rel="stylesheet" href="./css/main.css" />
-    <link rel="stylesheet" href="./css/components.css" />
-    <link rel="stylesheet" href="./css/responsive.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Muli:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <!-- Header & Navigation -->
-    <header class="header">
-      <nav class="nav">
-        <div class="nav-container">
-          <a href="#home" class="nav-logo">
-            <img src="./img/logo.png" alt="Alicja Kur" class="logo-base" />
-            <img src="./img/logo_inside.png" alt="Alicja Kur" class="logo-overlay" />
-          </a>
-          <ul class="nav-menu">
-            <li class="nav-item">
-              <a href="#home" class="nav-link">Home</a>
-            </li>
-            <li class="nav-item">
-              <a href="#about" class="nav-link">About</a>
-            </li>
-            <li class="nav-item">
-              <a href="#skills" class="nav-link">Skills</a>
-            </li>
-            <li class="nav-item">
-              <a href="#projects" class="nav-link">Projects</a>
-            </li>
-            <li class="nav-item">
-              <a href="#contact" class="nav-link">Contact</a>
-            </li>
-          </ul>
-          <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-          </div>
-        </div>
-      </nav>
-    </header>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alicja Kur, UX/UI designer</title>
+<meta name="description" content="UX/UI designer in Eindhoven who takes products from research and Figma prototype to front-end code.">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html">Alicja Kur</a>
+<nav aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#experience">Experience</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="main">
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-      <div class="hero-content">
-        <h1 class="hero-title">
-          Hi, I'm <span class="highlight">Alicja Kur</span>
-        </h1>
-        <p class="hero-subtitle">UI/UX • Web • Graphic Design</p>
-        <p class="hero-description">
-          I am a fourth-year ICT & Media Design student at Fontys University of
-          Applied Sciences in Eindhoven. </br>Welcome to my world!
-        </p>
-        <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary">View My Work</a>
-          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-        </div>
-      </div>
-      <div class="hero-image">
-        <div class="profile-placeholder">
-          <img src="./img/homeme.png" alt="Portrait" />
-        </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-      <div class="container">
-        <h2 class="section-title">About Me</h2>
-        <div class="about-content">
-          <div class="about-image">
-            <div class="about-placeholder">
-                <img src="./img/aboutme.png" alt="About Me" />
-            </div>
-          </div>
-          <div class="about-text">
-
-            <p>
-I am originally from Poland and after completing my vocational high school education in Computer Graphics, I decided to pursue opportunities abroad to expand my knowledge in design and apply my skills to real-world projects. I chose to study ICT & Media Design, where I am currently developing my expertise in UX/UI design and web development.</p>
-            <p>
-              I am an open and enthusiastic person who learns quickly and enjoys collaborating with others. I believe creativity has no limits and always strive to think big, approaching projects with ambition and curiosity. I am motivated to design solutions that are not only user-friendly and visually engaging but also have a meaningful impact, using my creativity and determination to make a difference.
-</p>
-            <p>
-              Outside of design, my greatest love is my Golden Retriever, Dexter, who fills my life with energy. My passion is sports, and staying active is a big part of my life, which goes hand in hand with my love for traveling. I'm always eager to discover new places and cultures.
-
-        <div class="hero-buttons">
-          <a href="./img/CV.pdf" target="_blank" class="btn btn-primary">View my CV</a>
-        </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-      <div class="container">
-        <h2 class="section-title">Skills & Technologies</h2>
-        <div class="skills-grid">
-          <div class="skill-category">
-            <h3>Soft Skills</h3>
-            <div class="skill-tags">
-              <span class="skill-tag">Communication</span>
-              <span class="skill-tag">Creativity</span>
-              <span class="skill-tag">Design Thinking</span>
-              <span class="skill-tag">Analysis</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <h3>Design</h3>
-            <div class="skill-tags">
-              <span class="skill-tag">Figma</span>
-              <span class="skill-tag">Photoshop</span>
-              <span class="skill-tag">Illustrator</span>
-              <span class="skill-tag">InDesign</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <h3>Technology</h3>
-            <div class="skill-tags">
-              <span class="skill-tag">HTML</span>
-              <span class="skill-tag">CSS</span>
-              <span class="skill-tag">JavaScript</span>
-              <span class="skill-tag-gray">React</span>
-              <span class="skill-tag-gray">SwiftUI</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-      <div class="container">
-        <h2 class="section-title">Featured Projects</h2>
-        <div class="projects-grid">
-
-          <div class="project-card" data-project="app-design">
-            <div class="project-image">
-              <div class="project-placeholder">📱</div>
-            </div>
-            <div class="project-content">
-              <h3 class="project-title">App Design</h3>
-              <p class="project-description">
-                Design of a football auction app for bidding on signed, worn player shirts, with social media visuals for promotion.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">Figma</span>
-                <span class="project-tag">Prototyping</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-card" data-project="hbs-website">
-            <div class="project-image">
-              <div class="project-placeholder">🎨</div>
-            </div>
-            <div class="project-content">
-              <h3 class="project-title">HBS Website</h3>
-              <p class="project-description">
-                Website created for an artist client from Greece.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">HTML</span>
-                <span class="project-tag">CSS</span>
-                <span class="project-tag">JavaScript</span>
-                <span class="project-tag">Figma</span>
-                <span class="project-tag">Version Control</span>
-              </div>
-            </div>
-          </div>
-
-
-          <div class="project-card" data-project="international-projects">
-            <div class="project-image">
-              <div class="project-placeholder">🌎</div>
-            </div>
-            <div class="project-content">
-              <h3 class="project-title">Charrette project</h3>
-              <p class="project-description">
-                International project in Copenhagen, Denmark focused on redesigning a building to make it more visible, inviting, and engaging.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">Photoshop</span>
-                <span class="project-tag">Figma</span>
-                <span class="project-tag">Problem-Solving</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-      <div class="container">
-        <h2 class="section-title">Get In Touch</h2>
-        <div class="contact-content">
-          <div class="contact-info">
-            <h3>Let's work together!</h3>
-            <p>
-              I'm always interested in new opportunities and exciting projects.
-              Whether you have a question or just want to say hi, feel free to
-              reach out!
-            </p>
-           
-            <div class="social-links">
-              <a href="https://www.linkedin.com/in/alicja-kur" target="_blank" class="social-link">LinkedIn</a>
-            </div>
-          </div>
-          <div class="contact-details">
-              <div class="contact-item">
-                <span class="contact-icon">📧</span>
-                <span>alicja.kur001@gmail.com</span>
-              </div>
-              <div class="contact-item">
-                <span class="contact-icon">📱</span>
-                <span>+48 664 738 688</span>
-              </div>
-              <div class="contact-item">
-                <span class="contact-icon">📍</span>
-                <span>Eindhoven, Netherlands</span>
-              </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container">
-        <p>&copy; 2025 Alicja Kur</p>
-      </div>
-    </footer>
-
-    <!-- Project Modal -->
-    <div id="project-modal" class="modal">
-      <div class="modal-content">
-        <span class="modal-close">&times;</span>
-        <div class="modal-header">
-          <h2 id="modal-title">Project Title</h2>
-        </div>
-        <div class="modal-body">
-          <div class="modal-image">
-            <div id="modal-placeholder" class="modal-project-image">📱</div>
-          </div>
-          <div class="modal-details">
-            <p id="modal-description">Project description will appear here...</p>
-            <div class="modal-info">
-              <h4>Expertise:</h4>
-              <div id="modal-tags" class="modal-tech-tags">
-              </div>
-              <h4>Project Details:</h4>
-              <div id="modal-extra-content" class="modal-extra">
-              </div>
-              <div class="modal-links">
-                <a href="#" id="modal-demo-link" class="btn btn-primary" target="_blank">Figma Design</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <script src="./js/main.js"></script>
-    <script src="./js/navigation.js"></script>
-    <script src="./js/animations.js"></script>
-    <script src="./js/modal.js"></script>
-  </body>
+<section class="hero"><div class="wrap">
+<div><h1>Alicja Kur designs products people can use right away.</h1>
+<p>UX/UI designer and front-end developer in Eindhoven. I take an idea from research and concept to a Figma prototype, and I can build it in React, HTML, CSS and JavaScript.</p>
+<div class="actions"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="assets/CV_Alicja_Kur.pdf" target="_blank">Download CV</a></div></div>
+<img src="assets/img/portrait.webp" width="600" height="590" alt="Portrait of Alicja in red and violet light">
+</div></section>
+<section class="wrap" id="work"><h2 class="intro">Selected work</h2><a class="project taal" href="work/taaltreffer.html">
+<div class="text"><div><h3>Taaltreffer</h3><p>A Dutch vocabulary game for newly arrived teenagers learning the language.</p><small>Graduation project with MindLabs and FuturesLab, 2026</small></div><span class="go">Read the case study</span></div>
+<div class="art"><div class="tiles" aria-hidden="true"><div><b>T</b><b>A</b><b>A</b><b>L</b></div><div><b>T</b><b>R</b><b class="blank"></b><b>F</b><b>F</b><b class="blank"></b><b>R</b></div></div></div></a><a class="project mws" href="work/matchwornshirt.html">
+<div class="text"><div><h3>MatchWornShirt app</h3><p>Bidding on signed, match-worn football shirts, plus social visuals to promote the auctions.</p><small>UX/UI and graphic design internship, 2024–2025</small></div><span class="go">Read the case study</span></div>
+<div class="art"><img src="assets/img/app.webp" alt="App screen listing Paris Saint-Germain shirts up for auction"></div></a><a class="project osram" href="work/osramhuset.html">
+<div class="text"><div><h3>Osramhuset</h3><p>Making a community building in Copenhagen easier to find, read and join.</p><small>International charrette: research, wayfinding, campaign</small></div><span class="go">Read the case study</span></div>
+<div class="art"><img src="assets/img/osram-sign.webp" alt="Street sign mockup pointing to Osramhuset"></div></a><a class="project hbs" href="work/hbs.html">
+<div class="text"><div><h3>Homo Bradypous Symbioticus</h3><p>A website for a Greek artist that presents her work and invites visitors to collaborate.</p><small>Web design and front-end development</small></div><span class="go">Read the case study</span></div>
+<div class="art"><img src="assets/img/hbs-poster.webp" alt="Home page of the artist's website"></div></a></section>
+<section class="wrap about" id="about">
+<img src="assets/img/about.webp" width="600" height="626" alt="Alicja smiling">
+<div><h2>About me</h2>
+<p>I'm from Poland, where I trained as a computer graphic designer before moving to the Netherlands to study ICT &amp; Media Design. I like working closely with stakeholders and developers, and several years of leading teams in hospitality taught me to listen first.</p>
+<p>Away from the screen you'll find me doing sport, travelling, or out with Dexter, my golden retriever.</p>
+<div class="skills">
+<div><h3>UX/UI</h3><ul><li>User research</li><li>Concept development</li><li>Figma prototyping</li><li>Stakeholder feedback</li></ul></div>
+<div><h3>Build</h3><ul><li>HTML and CSS</li><li>JavaScript</li><li>React</li><li>Git</li></ul></div>
+<div><h3>Graphic</h3><ul><li>Photoshop</li><li>Illustrator</li><li>InDesign</li></ul></div>
+</div></div></section>
+<section class="wrap exp" id="experience"><h2>Experience and education</h2><ol><li><span class="when">February – July 2026</span><div><h3>UX/UI design intern, MindLabs, Tilburg</h3><p>Designed an educational Dutch-learning game from concept to interactive screens, built it in React with a frontend developer, and ran stakeholder feedback sessions.</p></div></li><li><span class="when">September 2024 – January 2025</span><div><h3>UX/UI and graphic design intern, MatchWornShirt, Amsterdam</h3><p>Created campaign graphics for football clubs, did UX research, and prototyped an AI-powered tool that uses OCR to check the spelling of names and numbers on shirts.</p></div></li><li><span class="when">March – April 2020</span><div><h3>Graphic design intern, Mangolabs, Budapest</h3><p>Designed the visual identity for SaveSarah, an app that tracks hikers in the mountains: logo, colour palette and brand guide.</p></div></li><li><span class="when">September 2022 – June 2026</span><div><h3>Bachelor, ICT & Media Design, Fontys, Eindhoven</h3><p>Focus on UX/UI design and web development.</p></div></li><li><span class="when">2017 – 2021</span><div><h3>Computer Graphic Designer, Technical School no. 15, Wrocław</h3></div></li></ol></section>
+</main>
+<section class="dark" id="contact"><div class="wrap">
+<h2>Let's talk</h2>
+<p>I'm open to UX/UI and product design opportunities. I'm based in Eindhoven.</p>
+<div class="actions"><a class="btn" href="mailto:alicja.kur001@gmail.com">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/alicja-kur" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="assets/CV_Alicja_Kur.pdf" target="_blank">Download CV</a></div>
+<p><a href="mailto:alicja.kur001@gmail.com">alicja.kur001@gmail.com</a></p>
+<footer>© 2026 Alicja Kur</footer>
+</div></section>
+</body>
 </html>
